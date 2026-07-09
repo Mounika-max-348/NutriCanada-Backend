@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+
+# Only needed if you run push_to_huggingface.py - not required to run
+# the extension/server itself.
+# datasets
+# huggingface_hub
+# pandas
+# pyarrow
